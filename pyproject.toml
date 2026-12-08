@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "switch-tvos-perf-kit"
+version = "1.0.0"
+description = "Universal performance & memory optimization toolkit, GPU BC-to-ASTC 4x4 transcoder reference, and Agent Skill for Switch-to-Apple-Silicon / tvOS (2 GiB Jetsam) Metal ports"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+keywords = ["apple-tv", "tvos", "apple-silicon", "metal", "astc", "bc-to-astc", "nintendo-switch", "game-porting", "jetsam", "memory-optimization", "agent-skill"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Topic :: Games/Entertainment",
+    "Topic :: System :: Benchmark",
+]
+
+[project.scripts]
+switch-perf-kit = "switch_perf_kit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
