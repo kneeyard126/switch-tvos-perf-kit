@@ -1,2 +1,2 @@
-"""Universal Metal / tvOS Switch-port performance & memory optimization toolkit."""
-__version__ = "1.0.0"
+"""Universal Metal / Vulkan-on-Metal / tvOS Switch-port performance & memory toolkit (v2.0)."""
+__version__ = "2.0.0"
